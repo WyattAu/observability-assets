@@ -88,3 +88,12 @@ emitting build. Adding an alert for a new metric requires a row here.
 dashboard schema sanity (`title`, `panels`, `schemaVersion`, datasource
 UID), and that every alert rule references a metric documented in the
 matrix above or a `metrics-kit`-emitted name.
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Purpose and asset inventory | `README.md` |
+| Alert rules | `alerts/rules.yml` |
+| Dashboard definitions | `dashboards/` |
+| Scrape config | `victoriametrics/vmagent-scrape.yml` |

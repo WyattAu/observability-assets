@@ -1,0 +1,8 @@
+# observability-assets
+
+> Central VictoriaMetrics + Grafana assets for every shipping WyattAu build: scrape configuration, alert rules, and dashboards; one canonical home so metric names, alerts, and dashboards stop drifting across repos.
+
+- [README.md](README.md)
+- [rules.yml](alerts/rules.yml)
+- [dashboards](dashboards/)
+- [vmagent-scrape.yml](victoriametrics/vmagent-scrape.yml)
